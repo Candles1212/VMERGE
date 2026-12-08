@@ -3,5 +3,5 @@ plugins { id 'com.android.application' }
 android {
     namespace 'com.candles1212.vmerge'
     compileSdk 35
-    defaultConfig { applicationId 'com.candles1212.vmerge'; minSdk 26; targetSdk 35; versionCode 1; versionName '1.0' }
+    defaultConfig { applicationId 'com.candles1212.vmerge'; minSdk 29; targetSdk 35; versionCode 1; versionName '1.0' }
 }
